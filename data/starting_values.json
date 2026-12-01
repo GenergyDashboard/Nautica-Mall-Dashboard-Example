@@ -782,6 +782,23 @@
       "Loss Due to Export Limitation(R.)": 0.0,
       "Peak Power (kW)": 0.0,
       "Self-consumption Rate (%)": 85.134
+    },
+    "2026-12": {
+      "PV Yield (kWh)": 0.0,
+      "Inverter Yield (kWh)": 0.0,
+      "Export (kWh)": 0.0,
+      "Import (kWh)": 477.95,
+      "Consumption (kWh)": 477.95,
+      "Self-consumption (kWh)": 0.0,
+      "CO\u2082 Avoided (t)": 0.0,
+      "Standard Coal Saved (t)": 0.0,
+      "Revenue (R.)": 0.0,
+      "Charge (kWh)": 0.0,
+      "Discharge (kWh)": 0.0,
+      "Theoretical Yield (kWh)": 0.0,
+      "Loss Due to Export Limitation (kWh)": 0.0,
+      "Loss Due to Export Limitation(R.)": 0.0,
+      "Peak Power (kW)": 0.0
     }
   },
   "lifetime": {
@@ -843,8 +860,8 @@
       "PV Yield (kWh)": 917042.014,
       "Inverter Yield (kWh)": 917042.014,
       "Export (kWh)": 137118.467,
-      "Import (kWh)": 847583.496,
-      "Consumption (kWh)": 1627507.044,
+      "Import (kWh)": 848061.446,
+      "Consumption (kWh)": 1627984.994,
       "Self-consumption (kWh)": 779923.548,
       "CO\u2082 Avoided (t)": 98.671,
       "Standard Coal Saved (t)": 83.091,
@@ -858,18 +875,18 @@
       "Self-consumption Rate (%)": 85.048
     }
   },
-  "last_updated": "2026-11-30",
-  "last_run_date": "2026-11-30",
+  "last_updated": "2026-12-01",
+  "last_run_date": "2026-12-01",
   "last_daily": {
-    "PV Yield (kWh)": 2240.1099999999997,
-    "Inverter Yield (kWh)": 2240.1099999999997,
-    "Export (kWh)": 369.98,
-    "Import (kWh)": 1144.32,
-    "Consumption (kWh)": 3014.45,
-    "Self-consumption (kWh)": 1870.13,
+    "PV Yield (kWh)": 0.0,
+    "Inverter Yield (kWh)": 0.0,
+    "Export (kWh)": 0.0,
+    "Import (kWh)": 477.95,
+    "Consumption (kWh)": 477.95,
+    "Self-consumption (kWh)": 0,
     "CO\u2082 Avoided (t)": 0.0,
     "Standard Coal Saved (t)": 0.0,
-    "Revenue (R.)": 547.59,
+    "Revenue (R.)": 0.0,
     "Charge (kWh)": 0.0,
     "Discharge (kWh)": 0.0,
     "Theoretical Yield (kWh)": 0.0,
@@ -877,6 +894,23 @@
     "Loss Due to Export Limitation(R.)": 0.0
   },
   "previous_today": {
+    "Global Irradiation (kWh/\u33a1)": 0.0,
+    "Average Temperature(\u00b0C)": 0.0,
+    "Theoretical Yield (kWh)": 0.0,
+    "PV Yield (kWh)": 0.0,
+    "Inverter Yield (kWh)": 0.0,
+    "Export (kWh)": 0.0,
+    "Import (kWh)": 477.95,
+    "Loss Due to Export Limitation (kWh)": 0.0,
+    "Loss Due to Export Limitation(R.)": 0.0,
+    "Charge (kWh)": 0.0,
+    "Discharge (kWh)": 0.0,
+    "Revenue (R.)": 0.0,
+    "Consumption (kWh)": 477.95,
+    "Self-consumption (kWh)": 0
+  },
+  "previous_today_date": "2026-12-01",
+  "yesterday": {
     "Global Irradiation (kWh/\u33a1)": 0.0,
     "Average Temperature(\u00b0C)": 0.0,
     "Theoretical Yield (kWh)": 0.0,
@@ -893,23 +927,5 @@
     "Self-consumption (kWh)": 1870.13,
     "Self-consumption Rate (%)": 83.48
   },
-  "previous_today_date": "2026-11-30",
-  "yesterday": {
-    "Global Irradiation (kWh/\u33a1)": 0.0,
-    "Average Temperature(\u00b0C)": 0.0,
-    "Theoretical Yield (kWh)": 0.0,
-    "PV Yield (kWh)": 2664.85,
-    "Inverter Yield (kWh)": 2664.85,
-    "Export (kWh)": 332.0,
-    "Import (kWh)": 2448.6400000000003,
-    "Loss Due to Export Limitation (kWh)": 0.0,
-    "Loss Due to Export Limitation(R.)": 0.0,
-    "Charge (kWh)": 0.0,
-    "Discharge (kWh)": 0.0,
-    "Revenue (R.)": 491.35999999999996,
-    "Consumption (kWh)": 4781.49,
-    "Self-consumption (kWh)": 2332.85,
-    "Self-consumption Rate (%)": 87.54
-  },
-  "yesterday_date": "2026-11-29"
+  "yesterday_date": "2026-11-30"
 }
