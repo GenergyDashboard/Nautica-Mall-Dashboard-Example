@@ -1,6 +1,6 @@
 {
   "plant": "Nautica Shopping Centre",
-  "last_updated": "2026-12-04 15:51",
+  "last_updated": "2026-12-04 23:44",
   "yesterday": {
     "date": "2026-12-03",
     "data": {
@@ -26,39 +26,39 @@
       "Global Irradiation (kWh/\u33a1)": 0.0,
       "Average Temperature(\u00b0C)": 0.0,
       "Theoretical Yield (kWh)": 0.0,
-      "PV Yield (kWh)": 4354.31,
-      "Inverter Yield (kWh)": 4354.31,
-      "Export (kWh)": 731.89,
+      "PV Yield (kWh)": 5731.38,
+      "Inverter Yield (kWh)": 5731.38,
+      "Export (kWh)": 792.96,
       "Import (kWh)": 0,
       "Loss Due to Export Limitation (kWh)": 0.0,
       "Loss Due to Export Limitation(R.)": 0.0,
       "Charge (kWh)": 0.0,
       "Discharge (kWh)": 0.0,
-      "Revenue (R.)": 1083.18,
-      "Consumption (kWh)": 3057.09,
-      "Self-consumption (kWh)": 3622.42,
-      "Self-consumption Rate (%)": 83.19
+      "Revenue (R.)": 1173.56,
+      "Consumption (kWh)": 4671.91,
+      "Self-consumption (kWh)": 4938.42,
+      "Self-consumption Rate (%)": 86.17
     }
   },
   "current_month": {
     "period": "2026-12",
     "data": {
-      "PV Yield (kWh)": 4354.31,
-      "Inverter Yield (kWh)": 4354.31,
-      "Export (kWh)": 731.89,
-      "Import (kWh)": 3.6,
-      "Consumption (kWh)": 3626.02,
-      "Self-consumption (kWh)": 3622.42,
+      "PV Yield (kWh)": 5731.38,
+      "Inverter Yield (kWh)": 5731.38,
+      "Export (kWh)": 792.96,
+      "Import (kWh)": 302.42,
+      "Consumption (kWh)": 5240.84,
+      "Self-consumption (kWh)": 4938.42,
       "CO\u2082 Avoided (t)": 0.0,
       "Standard Coal Saved (t)": 0.0,
-      "Revenue (R.)": 1083.18,
+      "Revenue (R.)": 1173.56,
       "Charge (kWh)": 0.0,
       "Discharge (kWh)": 0.0,
       "Theoretical Yield (kWh)": 0.0,
       "Loss Due to Export Limitation (kWh)": 0.0,
       "Loss Due to Export Limitation(R.)": 0.0,
       "Peak Power (kW)": 0.0,
-      "Self-consumption Rate (%)": 83.19
+      "Self-consumption Rate (%)": 86.17
     }
   },
   "monthly": {
@@ -846,22 +846,22 @@
       "Self-consumption Rate (%)": 85.13
     },
     "2026-12": {
-      "PV Yield (kWh)": 4354.31,
-      "Inverter Yield (kWh)": 4354.31,
-      "Export (kWh)": 731.89,
-      "Import (kWh)": 3.6,
-      "Consumption (kWh)": 3626.02,
-      "Self-consumption (kWh)": 3622.42,
+      "PV Yield (kWh)": 5731.38,
+      "Inverter Yield (kWh)": 5731.38,
+      "Export (kWh)": 792.96,
+      "Import (kWh)": 302.42,
+      "Consumption (kWh)": 5240.84,
+      "Self-consumption (kWh)": 4938.42,
       "CO\u2082 Avoided (t)": 0.0,
       "Standard Coal Saved (t)": 0.0,
-      "Revenue (R.)": 1083.18,
+      "Revenue (R.)": 1173.56,
       "Charge (kWh)": 0.0,
       "Discharge (kWh)": 0.0,
       "Theoretical Yield (kWh)": 0.0,
       "Loss Due to Export Limitation (kWh)": 0.0,
       "Loss Due to Export Limitation(R.)": 0.0,
       "Peak Power (kW)": 0.0,
-      "Self-consumption Rate (%)": 83.19
+      "Self-consumption Rate (%)": 86.17
     }
   },
   "lifetime": {
@@ -920,34 +920,34 @@
       "Self-consumption Rate (%)": 86.48
     },
     "2026": {
-      "PV Yield (kWh)": 1288213.13,
-      "Inverter Yield (kWh)": 1288213.13,
-      "Export (kWh)": 192697.75,
-      "Import (kWh)": 225412.53,
-      "Consumption (kWh)": 1305631.65,
-      "Self-consumption (kWh)": 1095515.38,
+      "PV Yield (kWh)": 1289590.2,
+      "Inverter Yield (kWh)": 1289590.2,
+      "Export (kWh)": 192758.81,
+      "Import (kWh)": 225711.36,
+      "Consumption (kWh)": 1307246.48,
+      "Self-consumption (kWh)": 1096831.38,
       "CO\u2082 Avoided (t)": 138.14,
       "Standard Coal Saved (t)": 116.33,
-      "Revenue (R.)": 285401.41,
+      "Revenue (R.)": 285491.79,
       "Charge (kWh)": 0.0,
       "Discharge (kWh)": 0.0,
       "Theoretical Yield (kWh)": 0.0,
       "Loss Due to Export Limitation (kWh)": 0.0,
       "Loss Due to Export Limitation(R.)": 0.0,
       "Peak Power (kW)": 593.66,
-      "Self-consumption Rate (%)": 85.04
+      "Self-consumption Rate (%)": 85.05
     }
   },
   "all_time_totals": {
-    "PV Yield (kWh)": 3568805.32,
-    "Inverter Yield (kWh)": 3568805.32,
-    "Export (kWh)": 392217.35,
-    "Import (kWh)": 710000.54,
-    "Consumption (kWh)": 3769258.88,
-    "Self-consumption (kWh)": 3176587.97,
+    "PV Yield (kWh)": 3570182.38,
+    "Inverter Yield (kWh)": 3570182.38,
+    "Export (kWh)": 392278.41,
+    "Import (kWh)": 710299.36,
+    "Consumption (kWh)": 3770873.71,
+    "Self-consumption (kWh)": 3177903.97,
     "CO\u2082 Avoided (t)": 1221.42,
     "Standard Coal Saved (t)": 1028.57,
-    "Revenue (R.)": 855767431.66,
+    "Revenue (R.)": 855767522.05,
     "Charge (kWh)": 0.0,
     "Discharge (kWh)": 0.0,
     "Theoretical Yield (kWh)": 0.0,
@@ -959,49 +959,49 @@
   "savings": {
     "today": {
       "pv_savings": {
-        "peak": 1331.07,
-        "standard": 5057.67,
+        "peak": 1814.64,
+        "standard": 6895.09,
         "off_peak": 0.0,
-        "total": 6388.74
+        "total": 8709.73
       },
       "export_savings": {
-        "standard": 1040.56,
+        "standard": 1127.38,
         "off_peak": 0.0,
-        "total": 1040.56
+        "total": 1127.38
       },
-      "total": 7429.3
+      "total": 9837.11
     },
     "current_month": {
       "pv_savings": {
-        "peak": 1339.47,
-        "standard": 5052.95,
+        "peak": 1826.08,
+        "standard": 6888.65,
         "off_peak": 0.0,
-        "total": 6392.41
+        "total": 8714.73
       },
       "export_savings": {
-        "standard": 1039.59,
+        "standard": 1126.33,
         "off_peak": 0.0,
-        "total": 1039.59
+        "total": 1126.33
       },
-      "total": 7432.0
+      "total": 9841.06
     },
     "all_time": {
       "pv_savings": {
-        "peak": 519630.96,
-        "standard": 3709393.06,
+        "peak": 520117.57,
+        "standard": 3711228.76,
         "off_peak": 819609.43,
-        "total": 5048633.62
+        "total": 5050955.94
       },
       "export_savings": {
-        "standard": 454000.42,
+        "standard": 454087.16,
         "off_peak": 95318.71,
-        "total": 549319.19
+        "total": 549405.93
       },
-      "total": 5597952.81
+      "total": 5600361.87
     }
   },
   "hourly": {
-    "current_hour": 14,
+    "current_hour": 22,
     "pv": [
       0.0,
       0.0,
@@ -1018,11 +1018,11 @@
       657.16,
       655.8,
       619.32,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
+      548.24,
+      435.25,
+      269.84,
+      111.01,
+      12.74,
       0.0,
       0.0,
       0.0,
@@ -1044,14 +1044,14 @@
       291.03,
       300.43,
       284.24,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
+      284.25,
+      272.34,
+      257.41,
+      196.55,
+      181.16,
+      150.32,
+      140.29,
+      132.5,
       0.0
     ],
     "grid": [
@@ -1073,11 +1073,11 @@
       0,
       0,
       0,
-      0,
-      0,
-      0,
-      0,
-      0,
+      85.55,
+      168.42,
+      150.32,
+      140.29,
+      132.5,
       0
     ],
     "export": [
@@ -1096,8 +1096,8 @@
       151.79,
       138.29,
       122.61,
-      0.0,
-      0.0,
+      55.47,
+      5.6,
       0.0,
       0.0,
       0.0,
@@ -1122,14 +1122,14 @@
       97.01,
       100.14,
       94.74,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
+      94.75,
+      90.78,
+      85.8,
+      65.52,
+      60.38,
+      50.1,
+      46.76,
+      44.17,
       0.0
     ],
     "avg_grid": [
@@ -1148,14 +1148,14 @@
       0.94,
       1.96,
       0.17,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
+      1.11,
+      11.18,
+      43.01,
+      55.47,
+      72.45,
+      62.63,
+      58.45,
+      55.21,
       0.0
     ],
     "avg_pv": [
@@ -1174,11 +1174,11 @@
       219.06,
       218.6,
       206.44,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
+      182.74,
+      145.08,
+      89.95,
+      37.0,
+      4.24,
       0.0,
       0.0,
       0.0,
